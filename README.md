@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <strong>当前版本 1.5.1</strong> &nbsp;·&nbsp; Windows 64位 &nbsp;·&nbsp; 默认 F6 &nbsp;·&nbsp; MIT（宽松开源许可）
+  <strong>当前版本 1.5.1</strong> &nbsp;·&nbsp; Windows 64位 &nbsp;·&nbsp; 默认 F6 &nbsp;·&nbsp; MITNC-1.0
 </p>
 
 <p align="center">
@@ -177,6 +177,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\编译.ps1 -GamePa
 
 ## 许可与参与
 
-原创修改器、安装器源码和文档采用 [MIT（宽松开源许可）](LICENSE)，附[中文参考](LICENSE.zh-CN.md)。第三方组件保留各自许可，发布包同时提供 UnityDoorstop（加载入口）对应源码。游戏图片、程序、资源及商标的相关权利归原权利人，本项目为非官方玩家工具。
+原创修改器、安装器源码和文档采用 [MITNC-1.0](LICENSE)，附[中文参考](LICENSE.zh-CN.md)。第三方组件保留各自许可，发布包同时提供 UnityDoorstop（加载入口）对应源码。游戏图片、程序、资源及商标的相关权利归原权利人，本项目为非官方玩家工具。
+
+已发布版本的许可见对应版本附带的许可证。
 
 欢迎通过仓库问题反馈提出复现步骤或功能建议。提交前可先阅读[参与开发](CONTRIBUTING.md)，分享日志和截图时请移除个人信息。
